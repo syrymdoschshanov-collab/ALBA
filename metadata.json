@@ -1,0 +1,6 @@
+{
+  "name": "СпецДеталь — Автозапчасти и спецтехника | Кулманова 1",
+  "description": "Онлайн-магазин и склад запчастей по адресу Кулманова 1: Caterpillar, Perkins, Manitou, Liebherr, Daewoo, Komatsu, JCB. Прямые заказы, платёжные шлюзы и складской учёт.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
