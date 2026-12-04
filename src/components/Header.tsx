@@ -1,8 +1,11 @@
+import type { TranslationContent } from '../i18n/translations.ts';
+
 interface HeaderProps {
+  t: TranslationContent['nav'];
   onRequestQuote: () => void;
 }
 
-export function Header({ onRequestQuote }: HeaderProps) {
+export function Header({ t, onRequestQuote }: HeaderProps) {
   return (
     <header className="sticky top-0 z-40 bg-[#F7F7F5]/95 backdrop-blur-sm border-b border-zinc-200">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-8">
@@ -16,32 +19,32 @@ export function Header({ onRequestQuote }: HeaderProps) {
 
         {/* Zone 2: 4 Single-line Text Navigation Links */}
         <nav
-          aria-label="Основная навигация"
+          aria-label="Primary navigation"
           className="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-600"
         >
           <a
             href="#capabilities"
             className="py-1 whitespace-nowrap shrink-0 transition-colors hover:text-zinc-950 hover:underline underline-offset-4"
           >
-            Схема поставок
+            {t.capabilities}
           </a>
           <a
             href="#brands"
             className="py-1 whitespace-nowrap shrink-0 transition-colors hover:text-zinc-950 hover:underline underline-offset-4"
           >
-            Бренды
+            {t.brands}
           </a>
           <a
             href="#samples"
             className="py-1 whitespace-nowrap shrink-0 transition-colors hover:text-zinc-950 hover:underline underline-offset-4"
           >
-            Образцы узлов
+            {t.samples}
           </a>
           <a
             href="#request"
             className="py-1 whitespace-nowrap shrink-0 transition-colors hover:text-zinc-950 hover:underline underline-offset-4"
           >
-            Контакты
+            {t.contacts}
           </a>
         </nav>
 
@@ -52,7 +55,7 @@ export function Header({ onRequestQuote }: HeaderProps) {
             onClick={onRequestQuote}
             className="px-4 py-2.5 min-h-[40px] bg-zinc-900 text-white text-sm font-medium rounded-lg hover:bg-zinc-800 transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500"
           >
-            Отправить запрос
+            {t.requestQuote}
           </button>
         </div>
       </div>
